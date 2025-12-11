@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Background gradient circle -->
+    <path
+        android:fillColor="#797B7E"
+        android:pathData="M24,4C12.95,4 4,12.95 4,24s8.95,20 20,20 20-8.95 20-20S35.05,4 24,4z"/>
+    <!-- Shoulder shape (bolder base) -->
+    <path
+        android:fillColor="#D3DFEB"
+        android:pathData="M12,36c0-4.4 7.33-8 12-8s12,3.6 12,8v4H12v-4z"/>
+    <!-- Head (partial gradient, lighter top) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24,15c-4,0-7,3.13-7,7s3,7 7,7 7-3.13 7-7-3-7-7-7z"/>
+    <!-- Decorative collar/accent -->
+    <path
+        android:fillColor="#34040303"
+        android:pathData="M18,31a6,3 0 1,0 12,0a6,3 0 1,0 -12,0"/>
+</vector>

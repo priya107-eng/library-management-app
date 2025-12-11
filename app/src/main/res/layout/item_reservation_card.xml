@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#fffbe6"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="2dp"
+    android:clipToPadding="false">
+
+    <!-- Book Title -->
+    <TextView
+        android:id="@+id/tvBookTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#d35400"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Student Details: Multi-line -->
+    <TextView
+        android:id="@+id/tvStudentName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student details"
+        android:textSize="15sp"
+        android:textColor="#444"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="2dp"
+        android:maxLines="5"
+        android:ellipsize="end"/>
+
+    <!-- Requested Date -->
+    <TextView
+        android:id="@+id/tvRequestedDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Requested: "
+        android:textSize="14sp"
+        android:textColor="#636e72"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="2dp"/>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pending"
+        android:textSize="14sp"
+        android:textColor="#636e72"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp">
+
+        <Button
+            android:id="@+id/btnApprove"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Approve"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#00b894"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnReject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reject"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#d63031"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delete"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#6c3483"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+</LinearLayout>

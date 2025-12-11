@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F8FC"
+    android:padding="20dp"
+    android:clipToPadding="false">
+
+    <!-- Toolbar for navigation -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarMyBookings"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#0984e3"
+        android:title="@string/my_bookings"
+        android:titleTextColor="#fff" />
+
+    <!-- Title (optional, could be omitted if using only Toolbar) -->
+    <TextView
+        android:id="@+id/tvBookingsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/my_bookings"
+        android:textSize="22sp"
+        android:textColor="#0984e3"
+        android:textStyle="bold"
+        android:layout_marginBottom="18dp"
+        android:contentDescription="@string/bookings_section_desc"
+        android:importantForAccessibility="yes" />
+
+    <!-- RecyclerView for bookings -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvBookings"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        android:contentDescription="@string/bookings_list_desc" />
+
+    <!-- Shown if there are no bookings -->
+    <TextView
+        android:id="@+id/tvNoBookings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/no_bookings_yet"
+        android:textSize="16sp"
+        android:textColor="#636e72"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:visibility="gone"
+        android:contentDescription="@string/no_bookings_desc"
+        android:importantForAccessibility="yes" />
+</LinearLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:id="@+id/tvBookTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book Title"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#0984e3"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:id="@+id/tvBookAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Author"
+            android:textSize="19sp"
+            android:textColor="#636e72"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvBookDept"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Department"
+            android:textSize="17sp"
+            android:textColor="#636e72"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvBookId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book ID"
+            android:textSize="16sp"
+            android:textColor="#636e72"
+            android:layout_marginBottom="26dp"/>
+
+        <Button
+            android:id="@+id/btnBookNow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Now"
+            android:backgroundTint="#00b894"
+            android:textColor="#fff"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

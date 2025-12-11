@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="4dp"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/imgBookCover"
+        android:layout_width="70dp"
+        android:layout_height="90dp"
+        android:src="@drawable/ic_book_placeholder"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:id="@+id/tvBookTitle"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:text="Book Title"
+        android:textSize="11sp"
+        android:gravity="center"/>
+
+</LinearLayout>

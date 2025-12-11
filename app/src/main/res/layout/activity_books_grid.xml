@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F8FC"
+    android:padding="12dp"
+    android:clipToPadding="false">
+
+    <!-- Section Header -->
+    <TextView
+        android:id="@+id/tvAllBooksTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="All Books"
+        android:textSize="22sp"
+        android:textColor="#0984e3"
+        android:textStyle="bold"
+        android:gravity="start"
+        android:layout_marginBottom="10dp"
+        android:importantForAccessibility="yes"
+        android:contentDescription="All Books section" />
+
+    <!-- SEARCH BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="40dp"
+            android:hint="Search books"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:singleLine="true"
+            android:padding="8dp"
+            android:textSize="15sp"
+            android:background="?android:attr/editTextBackground"
+            android:textColor="#273c75"
+            android:contentDescription="Enter keywords to search books"
+            />
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Search"
+            android:textAllCaps="false"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#0984e3"
+            android:textColor="@android:color/white"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:contentDescription="Tap to search books"
+            />
+    </LinearLayout>
+
+    <!-- Books grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvBooksGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:scrollbars="vertical"
+        android:padding="2dp"
+        android:background="#F4F8FC"
+        android:contentDescription="Books grid, displays matching books"
+        />
+</LinearLayout>

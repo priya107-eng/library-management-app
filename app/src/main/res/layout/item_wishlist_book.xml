@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Book Cover -->
+        <ImageView
+            android:id="@+id/imgBookCover"
+            android:layout_width="64dp"
+            android:layout_height="90dp"
+            android:layout_alignParentStart="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_book_placeholder"
+            android:contentDescription="@string/book_cover" />
+
+        <!-- Book Info Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgBookCover"
+            android:layout_alignTop="@id/imgBookCover"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <!-- Book Title -->
+            <TextView
+                android:id="@+id/tvBookTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/book_title"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="#1d3557"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:importantForAccessibility="yes"
+                android:contentDescription="@string/book_title_desc" />
+
+            <!-- Author -->
+            <TextView
+                android:id="@+id/tvBookAuthor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/by_author"
+                android:textColor="#636e72"
+                android:textSize="13sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:contentDescription="@string/book_author_desc" />
+
+            <!-- Department -->
+            <TextView
+                android:id="@+id/tvBookDept"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="@string/book_department"
+                android:textColor="#0984e3"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:contentDescription="@string/book_department_desc" />
+
+            <!-- Booking Count -->
+            <TextView
+                android:id="@+id/tvBookingCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="@string/bookings_count_default"
+                android:textColor="#1d3557"
+                android:textSize="12sp"
+                android:contentDescription="@string/bookings_count_desc" />
+
+            <!-- Wishlist Count -->
+            <TextView
+                android:id="@+id/tvWishlistCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="@string/wishlist_count_default"
+                android:textColor="#0077b6"
+                android:textSize="12sp"
+                android:contentDescription="@string/wishlist_count_desc" />
+
+            <!-- Availability -->
+            <TextView
+                android:id="@+id/tvAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/book_available_default"
+                android:textColor="#008000"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:contentDescription="@string/book_availability_desc" />
+
+            <!-- Inventory/Stock Count -->
+            <TextView
+                android:id="@+id/tvBookCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/in_stock_count"
+                android:textColor="#636e72"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="2dp"
+                android:contentDescription="@string/book_stock_count_desc"/>
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

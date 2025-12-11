@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1090252911744",
+    "firebase_url": "https://admin-21d92-default-rtdb.firebaseio.com",
+    "project_id": "admin-21d92",
+    "storage_bucket": "admin-21d92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090252911744:android:f9178a6b627d5d44996265",
+        "android_client_info": {
+          "package_name": "com.example.library"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnc1ufccKe3XxKG55YNqXzJqDDklVxvzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

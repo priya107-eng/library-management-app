@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#00000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:background="#FFFFFF"
+        android:layout_margin="16dp"
+        android:elevation="4dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add New Book"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="18dp"
+            android:textColor="#3674CB" />
+
+        <EditText
+            android:id="@+id/etBookTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book Title"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etBookAuthor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Author"
+            android:textSize="15sp"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/etBookDept"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Department"
+            android:textSize="14sp"
+            android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"
+            android:enabled="false"
+            android:focusable="false" />
+
+        <EditText
+            android:id="@+id/etBookId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book ID (optional)"
+            android:textSize="14sp"
+            android:inputType="text"
+            android:layout_marginBottom="10dp"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/etBookCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Available Copies"
+            android:inputType="number"
+            android:padding="8dp"
+            android:layout_marginBottom="14dp" />
+
+        <ImageView
+            android:id="@+id/ivBookImage"
+            android:layout_width="90dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_book_placeholder"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="12dp"
+            android:contentDescription="Book image" />
+
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Book Image"
+            android:backgroundTint="#0984e3"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="10dp"
+            android:drawableLeft="@drawable/ic_upload"
+            android:drawablePadding="4dp"
+            />
+
+        <Button
+            android:id="@+id/btnAddBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Book"
+            android:backgroundTint="#00b894"
+            android:textColor="@android:color/white"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

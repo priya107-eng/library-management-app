@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f3f6fd"
+    android:padding="20dp"
+    android:clipToPadding="false">
+
+    <!-- Header with Emoji -->
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📌 Book Reservations"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#fd79a8"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="All current pending reservations by students"
+        android:textSize="16sp"
+        android:textColor="#636e72"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Booking count label -->
+    <TextView
+        android:id="@+id/textBookingCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Bookings: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#636e72"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Reservation List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewReservations"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="4dp"/>
+
+    <!-- Optional: Empty state text -->
+    <TextView
+        android:id="@+id/tvNoReservations"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No reservations found."
+        android:textSize="16sp"
+        android:textColor="#b2bec3"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f3f6fd">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header with Emoji -->
+        <TextView
+            android:id="@+id/tvHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧑‍🎓 Student Details"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#0984e3"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Card: Student Profile -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#fff"
+            android:elevation="4dp"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+
+            <!-- Student Image -->
+            <ImageView
+                android:id="@+id/ivStudentImage"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_foreground"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvStudentName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="20sp"
+                android:textColor="#222"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/tvRollNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#636e72"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDepartment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#636e72"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvYear"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#636e72"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Counts Row: Issued/Booked -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvBooksIssuedCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Books Issued: 0"
+                    android:textSize="15sp"
+                    android:textColor="#388E3C"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginEnd="20dp"/>
+                <TextView
+                    android:id="@+id/tvBooksBookedCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Books Booked: 0"
+                    android:textSize="15sp"
+                    android:textColor="#1976D2"
+                    android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="16sp"
+                android:textColor="#636e72"
+                android:fontFamily="sans-serif"
+                android:layout_marginBottom="8dp"/>
+        </LinearLayout>
+
+        <!-- Issued Books Section -->
+        <TextView
+            android:id="@+id/tvBookListHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 Issued Books"
+            android:textSize="18sp"
+            android:textColor="#00b894"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- RecyclerView for real issued books data -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewIssuedBooks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:nestedScrollingEnabled="false" />
+
+        <!-- Action Buttons -->
+        <Button
+            android:id="@+id/btnEditDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✏ Edit Details"
+            android:backgroundTint="#0984e3"
+            android:textColor="#fff"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnRemoveStudent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❌ Remove Student"
+            android:backgroundTint="#d63031"
+            android:textColor="#fff"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+</ScrollView>

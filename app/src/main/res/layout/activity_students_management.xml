@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#f3f6fd">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🧑‍🎓 Students Management"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#fd79a8"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Subtitle: shows selected department -->
+    <TextView
+        android:id="@+id/tvDepartmentSelected"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/department_placeholder"
+        android:textSize="16sp"
+        android:textColor="#636e72"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="7dp"/>
+
+    <!-- Issued/Booked Counts Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/tvTotalIssued"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Issued: 0"
+            android:textSize="14sp"
+            android:textColor="#388E3C"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginEnd="18dp"/>
+
+        <TextView
+            android:id="@+id/tvTotalBooked"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Booked: 0"
+            android:textSize="14sp"
+            android:textColor="#1976D2"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+
+    <!-- RecyclerView for students list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewStudents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="10dp" />
+
+    <!-- Add Student Button -->
+    <Button
+        android:id="@+id/btnAddStudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_new_student"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#fd79a8"
+        android:textColor="#fff"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif-medium"
+        android:elevation="4dp"/>
+</LinearLayout>

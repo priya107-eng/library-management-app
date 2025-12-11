@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFB"
+    android:padding="12dp"
+    android:clipToPadding="false">
+
+    <!-- Section Title -->
+    <TextView
+        android:id="@+id/tvLendBorrowTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/current_bookings_title"
+        android:textSize="20sp"
+        android:textColor="#0984e3"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"
+        android:importantForAccessibility="yes"
+        android:contentDescription="@string/current_bookings_title_desc" />
+
+    <!-- Bookings/borrowings list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLendBorrow"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="6dp"
+        android:clipToPadding="false"
+        android:contentDescription="@string/current_bookings_list_desc" />
+
+    <!-- Empty state message -->
+    <TextView
+        android:id="@+id/tvNoLendBorrow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/no_current_bookings"
+        android:textSize="15sp"
+        android:textColor="#b2bec3"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="12dp"
+        android:importantForAccessibility="yes"
+        android:contentDescription="@string/no_bookings_message" />
+</LinearLayout>

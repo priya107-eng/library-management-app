@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F8FC"
+    android:padding="18dp">
+
+    <!-- Department Title -->
+    <TextView
+        android:id="@+id/tvDepartmentTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Books - Department"
+        android:textSize="22sp"
+        android:textColor="#0984e3"
+        android:textStyle="bold"
+        android:gravity="start"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="6dp"
+        android:importantForAccessibility="yes"
+        android:contentDescription="Books by department" />
+
+    <!-- Books RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvBooks"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:clipToPadding="false"
+        android:background="@android:color/white"
+        android:scrollbars="vertical"/>
+
+    <!-- Empty State Message -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No books available."
+        android:textSize="16sp"
+        android:textColor="#636e72"
+        android:gravity="center"
+        android:paddingTop="18dp"
+        android:visibility="gone"
+        android:importantForAccessibility="yes"
+        android:contentDescription="No books are available in this department." />
+</LinearLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    card_view:cardCornerRadius="16dp"
+    card_view:cardElevation="8dp"
+    android:background="#ffffff">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Department emoji/icon -->
+        <TextView
+            android:id="@+id/tvShelfEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚"
+            android:textSize="42sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Department name -->
+        <TextView
+            android:id="@+id/tvShelfName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/department_name_placeholder"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2d3436"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Book count (localized) -->
+        <TextView
+            android:id="@+id/tvShelfCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/books_count_placeholder"
+            android:textSize="14sp"
+            android:textColor="#636e72"
+            android:gravity="center"
+            android:layout_marginBottom="2dp"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

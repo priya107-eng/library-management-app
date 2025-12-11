@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FC"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Toolbar at the top -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarStudentHome"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:layout_gravity="top"
+            android:background="#0984e3"
+            app:title="@string/library_management"
+            app:titleTextColor="#fff"
+            android:elevation="4dp"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            android:importantForAccessibility="yes"
+            android:contentDescription="@string/library_toolbar" />
+
+        <!-- Tab Layout below the Toolbar -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayoutStudentHome"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#FFFFFF"
+            app:tabIndicatorColor="#0984e3"
+            app:tabSelectedTextColor="#0984e3"
+            app:tabTextColor="#636e72"
+            app:tabMode="fixed"
+            android:importantForAccessibility="yes"
+            android:contentDescription="@string/tab_navigation" />
+
+        <!-- ViewPager2 for swiping between Fragments/Tabs -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPagerStudentHome"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="no" />
+
+    </LinearLayout>
+    <!-- Lottie Animated Button for AI Chat -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottie_ai_chat"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        app:lottie_fileName="robot_ai.json"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:contentDescription="Ask AI"
+        android:background="@android:color/transparent" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

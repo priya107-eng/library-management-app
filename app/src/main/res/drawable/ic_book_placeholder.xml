@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Book cover: slightly tilted rectangle -->
+    <path
+        android:fillColor="#FFEEEEEE"
+        android:pathData="M10 14 L34 8 L44 20 L20 26 Z" />
+
+    <!-- Book pages (shaded area under cover) -->
+    <path
+        android:fillColor="#FFC0C0C0"
+        android:pathData="M10 14 L20 26 L20 40 L10 28 Z" />
+
+    <!-- Spine shadow for depth -->
+    <path
+        android:fillColor="#FF888888"
+        android:pathData="M44 20 L44 34 L20 40 L20 26 Z" />
+
+    <!-- Side shadow for more volume -->
+    <path
+        android:fillColor="#FF666666"
+        android:pathData="M10 28 L20 40 L20 38 L10 26 Z" />
+
+    <!-- Page lines for realism -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M22 29 L42 24" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M22 32 L42 27" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M22 35 L42 30" />
+
+    <!-- Simple colored band for cover (using path, not rect) -->
+    <path
+        android:fillColor="#FFB0BEC5"
+        android:pathData="M14 18 H28 V21 H14 Z" />
+
+    <!-- Decorative accent for "label" (no text; use a filled path) -->
+    <path
+        android:fillColor="#FF757575"
+        android:pathData="M18 22 L28 22 L28 24 L18 24 Z" />
+</vector>

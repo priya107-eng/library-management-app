@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f9faff"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvEditBookHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Book Details"
+            android:textSize="22sp"
+            android:textColor="#3674CB"
+            android:textStyle="bold"
+            android:layout_marginBottom="22dp" />
+
+        <!-- Book Title -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book Title"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Author -->
+        <EditText
+            android:id="@+id/etAuthor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Author"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="14dp" />
+
+        <!-- In Stock Count -->
+        <EditText
+            android:id="@+id/etCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="In Stock"
+            android:inputType="number"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Booking Count -->
+        <EditText
+            android:id="@+id/etBookingCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Booking Count"
+            android:inputType="number"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Wishlist Count -->
+        <EditText
+            android:id="@+id/etWishlistCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Wishlist Count"
+            android:inputType="number"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Availability Switch -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Available"
+                android:textSize="16sp"
+                android:textColor="#212121"/>
+
+            <Switch
+                android:id="@+id/switchAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSaveBook"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="SAVE"
+            android:textStyle="bold"
+            android:backgroundTint="#00b894"
+            android:textColor="#fff"
+            android:textSize="17sp"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>

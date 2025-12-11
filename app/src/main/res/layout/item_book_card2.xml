@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:cardUseCompatPadding="true"
+    app:cardBackgroundColor="#FFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Book Cover -->
+        <ImageView
+            android:id="@+id/imgBookCover"
+            android:layout_width="64dp"
+            android:layout_height="90dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/book_cover_image"
+            android:src="@drawable/ic_book_placeholder"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <!-- Wishlist Heart (Top Right Corner) -->
+        <ImageView
+            android:id="@+id/imgWishlist"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_wishlist_border"
+            android:contentDescription="@string/wishlist_toggle"
+            android:padding="4dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Book Info Section -->
+        <LinearLayout
+            android:id="@+id/bookInfoSection"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/imgBookCover"
+            app:layout_constraintEnd_toStartOf="@id/imgWishlist"
+            app:layout_constraintBottom_toTopOf="@id/btnBookNow">
+
+            <TextView
+                android:id="@+id/tvBookTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/book_title_default"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="#1d3557"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:importantForAccessibility="yes"
+                android:contentDescription="@string/book_title_desc" />
+
+            <TextView
+                android:id="@+id/tvBookAuthor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/book_author_default"
+                android:textColor="#636e72"
+                android:textSize="13sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:contentDescription="@string/book_author_desc" />
+
+            <TextView
+                android:id="@+id/tvBookDept"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="@string/book_department_default"
+                android:textColor="#0984e3"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:contentDescription="@string/book_department_desc" />
+
+            <TextView
+                android:id="@+id/tvBookingCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="@string/bookings_count_default"
+                android:textColor="#1d3557"
+                android:textSize="12sp"
+                android:contentDescription="@string/bookings_count_desc" />
+
+            <TextView
+                android:id="@+id/tvWishlistCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="@string/wishlist_count_default"
+                android:textColor="#0077b6"
+                android:textSize="12sp"
+                android:contentDescription="@string/wishlist_count_desc" />
+
+            <TextView
+                android:id="@+id/tvAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/book_available_default"
+                android:textColor="#008000"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:contentDescription="@string/book_availability_desc" />
+
+            <TextView
+                android:id="@+id/tvBookCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/in_stock_count_default"
+                android:textColor="#636e72"
+                android:textSize="13sp"
+                android:contentDescription="@string/book_stock_count_desc"/>
+        </LinearLayout>
+
+        <!-- Book Now Button (bottom right) -->
+        <Button
+            android:id="@+id/btnBookNow"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="@string/book_now_button"
+            android:textColor="#ffffff"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#00b894"
+            app:cornerRadius="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/imgBookCover"
+            android:layout_marginBottom="8dp"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="@string/book_now_desc"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

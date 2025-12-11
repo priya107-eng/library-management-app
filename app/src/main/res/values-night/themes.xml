@@ -1,0 +1,18 @@
+<resources>
+    <!-- Main app theme: for all non-splash activities (dark) -->
+    <style name="Theme.Library" parent="Base.Theme.Library">
+        <!-- Customize your colors, fonts, etc. (dark) -->
+    </style>
+
+    <!-- NoActionBar theme: used for SplashActivity (dark) -->
+    <style name="Theme.Library.NoActionBar" parent="Base.Theme.Library">
+        <!-- No ActionBar for splash screen (inherits Base, dark mode) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Base application theme (dark) -->
+    <style name="Base.Theme.Library" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Example: <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f3f6fd">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Department Selector Button -->
+        <Button
+            android:id="@+id/btnSelectDepartment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/select_department"
+            android:backgroundTint="#6366f1"
+            android:textColor="#fff"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="18dp"
+            android:layout_marginTop="24dp"/>
+
+        <!-- Welcome Text with Emoji -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_admin"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#3742fa"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/library_dashboard"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#222"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Summary Cards Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <!-- Books Card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="100dp"
+                android:background="#ffe066"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📚"
+                    android:textSize="40sp" />
+                <TextView
+                    android:id="@+id/tvBookCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/zero"
+                    android:textSize="20sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif-medium"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/books"
+                    android:textSize="13sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif"/>
+            </LinearLayout>
+
+            <!-- Students Card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="100dp"
+                android:background="#9bf6ff"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧑‍🎓"
+                    android:textSize="40sp" />
+                <TextView
+                    android:id="@+id/tvStudentCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/zero"
+                    android:textSize="20sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif-medium"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/students"
+                    android:textSize="13sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif"/>
+            </LinearLayout>
+
+            <!-- Reservations Card -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="100dp"
+                android:background="#bdb2ff"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="12dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="4dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📌"
+                    android:textSize="40sp" />
+                <TextView
+                    android:id="@+id/tvReservationCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/zero"
+                    android:textSize="20sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif-medium"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/reservations"
+                    android:textSize="13sp"
+                    android:textColor="#333"
+                    android:fontFamily="sans-serif"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Quick Actions / Navigation -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/quick_actions"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnManageBooks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_books"
+            android:backgroundTint="#00b894"
+            android:textColor="#fff"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnManageStudents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_students"
+            android:backgroundTint="#0984e3"
+            android:textColor="#fff"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnManageReservations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/bookings"
+            android:backgroundTint="#fd79a8"
+            android:textColor="#fff"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- All Department Bookings Count Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/all_department_bookings"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#222"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="20dp" />
+
+        <LinearLayout
+            android:id="@+id/llDeptBookingCounts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"/>
+    </LinearLayout>
+</ScrollView>

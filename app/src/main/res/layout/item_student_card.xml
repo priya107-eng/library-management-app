@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FDF5D4"
+    android:orientation="horizontal"
+    android:padding="18dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="2dp">
+
+    <!-- Student Image -->
+    <ImageView
+        android:id="@+id/ivStudentImage"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="@string/student_image" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1">
+
+        <!-- Student Name -->
+        <TextView
+            android:id="@+id/tvStudentName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#222"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Roll Number -->
+        <TextView
+            android:id="@+id/tvStudentRoll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="15sp"
+            android:textColor="#444"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/tvStudentEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="#636e72"
+            android:fontFamily="sans-serif"/>
+
+        <!-- Counts Row -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <TextView
+                android:id="@+id/tvBooksIssuedCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Books Issued: 0"
+                android:textSize="13sp"
+                android:textColor="#2d862d"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="sans-serif"/>
+
+            <TextView
+                android:id="@+id/tvBooksBookedCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Books Booked: 0"
+                android:textSize="13sp"
+                android:textColor="#0d47a1"
+                android:fontFamily="sans-serif"/>
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <Button
+                android:id="@+id/btnViewDetails"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/view"
+                android:textColor="#fff"
+                android:backgroundTint="#0984e3"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnRemove"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/remove"
+                android:textColor="#fff"
+                android:backgroundTint="#d63031"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

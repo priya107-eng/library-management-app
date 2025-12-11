@@ -1,0 +1,19 @@
+<resources>
+    <!-- Main app theme: for all non-splash activities -->
+    <style name="Theme.Library" parent="Base.Theme.Library">
+        <!-- Customize your colors, fonts, etc. -->
+    </style>
+
+    <!-- NoActionBar theme: used for SplashActivity -->
+    <style name="Theme.Library.NoActionBar" parent="Base.Theme.Library">
+        <!-- No ActionBar for splash screen (inherits Base) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Base application theme (light) -->
+    <style name="Base.Theme.Library" parent="Theme.Material3.Light.NoActionBar">
+        <!-- You can set colorPrimary, colorSecondary, etc., here -->
+        <!-- Example: <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+</resources>

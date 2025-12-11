@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Lottie animated background fills the screen -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:lottie_fileName="background.json"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        android:scaleType="centerCrop" />
+
+    <!-- Optional dark overlay for button/text readability -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66FFFFFF" />
+
+    <!-- Foreground content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#161515"
+            android:layout_marginBottom="44dp" />
+
+        <Button
+            android:id="@+id/btnAdminLogin"
+            android:layout_width="260dp"
+            android:layout_height="58dp"
+            android:text="@string/admin_login"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#626C76"
+            android:textColor="#fff"
+            android:elevation="4dp"
+            android:layout_marginBottom="22dp"/>
+
+        <Button
+            android:id="@+id/btnStudentLogin"
+            android:layout_width="260dp"
+            android:layout_height="58dp"
+            android:text="@string/student_login"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#626C76"
+            android:textColor="#fff"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+</FrameLayout>

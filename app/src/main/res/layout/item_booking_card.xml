@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="3dp"
+    android:layout_marginBottom="12dp"
+    android:background="#fffbe6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        android:gravity="center_vertical">
+
+        <!-- Book cover image -->
+        <ImageView
+            android:id="@+id/imgBookCover"
+            android:layout_width="64dp"
+            android:layout_height="88dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_book_placeholder"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="@string/book_cover" />
+
+        <!-- Info Block -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvBookTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/book_title_default"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#333"
+                android:layout_marginBottom="4dp"
+                android:importantForAccessibility="yes"
+                android:contentDescription="@string/book_title_desc"/>
+
+            <TextView
+                android:id="@+id/tvBookAuthor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/by_author"
+                android:textSize="15sp"
+                android:textColor="#636e72"
+                android:layout_marginBottom="3dp"
+                android:contentDescription="@string/book_author_desc"/>
+
+            <TextView
+                android:id="@+id/tvBookingStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/booking_status_pending"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#d35400"
+                android:layout_marginBottom="3dp"
+                android:contentDescription="@string/booking_status_desc"/>
+
+            <TextView
+                android:id="@+id/tvStartDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/from_date"
+                android:textSize="14sp"
+                android:textColor="#2d3436"
+                android:layout_marginBottom="1dp"
+                android:contentDescription="@string/booking_start_date_desc"/>
+
+            <TextView
+                android:id="@+id/tvDueDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/to_date"
+                android:textSize="14sp"
+                android:textColor="#2d3436"
+                android:contentDescription="@string/booking_due_date_desc"/>
+        </LinearLayout>
+
+        <!-- Cancel Button -->
+        <Button
+            android:id="@+id/btnCancelBooking"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="12dp"
+            android:background="@drawable/rounded_cancel_button_bg"
+            android:gravity="center"
+            android:text="@string/cancel"
+            android:textAllCaps="true"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:contentDescription="@string/cancel_booking_button_desc"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
